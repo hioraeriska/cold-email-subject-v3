@@ -4,12 +4,14 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/hioraeriska/cold-email-subject-v3/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/hioraeriska/cold-email-subject-v3/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-Entry for the make.fun bounty "The Cold-Email Subject Line Formula"
-(slug `u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68`).
+A subject-line formula for cold email, entered in the make.fun
+bounty "The Cold-Email Subject Line Formula".
 
-Run: `node main.ts` writes `entry.txt` to `MAKEFUN_OUTPUT_DIR`
-(fallback `/output`) and prints the entry.
+How it works: name the reader, count the buyers who showed up,
+state the zero that was collected, give the exact minute the
+payment page died, note that it is still down, then offer the
+timestamps as proof. One filled example shows the formula ready
+to copy.
 
-The formula pairs a counted crowd of buyers with zero collected, an exact
-time the payment page died, the fact that it is still down, and an offer of
-the timestamps as proof.
+Run it with `node main.ts`; it prints the entry and writes
+`entry.txt` under `MAKEFUN_OUTPUT_DIR` (default `/output`).
